@@ -2,7 +2,7 @@
 
 A full-stack expense tracking app that uses AI to parse natural language input.
 
-Built by: **[Your Name]**
+Built by: **KHUSH SHAH**
 Time to build: **< 2 hours** (with AI assistance)
 
 ## 🎥 Demo
